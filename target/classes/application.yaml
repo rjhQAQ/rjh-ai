@@ -1,0 +1,8 @@
+spring:
+  ai:
+    dashscope:
+      api-key: sk-bdcb7faa14a2442c8c850efbca58bcfb  # 建议使用环境变量
+      chat:
+        options:
+          model: qwen-plus  # 可选：qwen-turbo, qwen-max等
+          temperature: 0.7
